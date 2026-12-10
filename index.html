@@ -49,107 +49,171 @@
             I am a first-year Ph.D. student in Computer Science at Johns Hopkins University, working with Prof. <a href="https://scholar.google.com/citations?user=XUsauXIAAAAJ&hl=en">Anand Bhattad</a> and also closely with Prof. <a href="https://scholar.google.com/citations?user=FJ-huxgAAAAJ&hl=en">Alan Yuille</a>. Before beginning my Ph.D., I earned my M.S. in Computer Science from Johns Hopkins University. I also have been fortunate to collaborate with Prof. <a href="https://scholar.google.com/citations?user=KomQOFkAAAAJ&hl=zh-CN&oi=ao">Lei Feng</a>, Dr. <a href="https://scholar.google.com/citations?hl=en&user=yLYj88sAAAAJ">Jieneng Chen</a> and Prof. <a href="https://scholar.google.com/citations?user=GRMMc_MAAAAJ&hl=en">Yilun Du</a>.
             </p>
             <p>
-            At present, I focus on integrating richer real-world knowledge into <b>World Action Models (WAMs)</b>. Earlier, I worked on adversarial robustness and weakly supervised learning for large multimodal models, which laid the groundwork for my current research.
+            At present, I focus on integrating real-world knowledge into <b>Generative Models/World Models.</b> Earlier, I worked on adversarial robustness and weakly supervised learning for large multimodal models, which laid the groundwork for my current research.
             </p>
 
             <h2>Research Interests</h2>
-            <p>
-            My research focuses on scalable world models and generative models for embodied agents. I am especially interested in:
-            </p>
+            <p>I study how to build and evaluate scalable generative world models for embodied agents.</p>
 
             <ul>
-                <li>
-                    <i>How should we evaluate the effectiveness and robustness of world models for embodied agents?</i>
-                    <br>Unlike entertainment applications that emphasize visual appearance, which metrics best capture real utility for embodied agents—visual fidelity, physical accuracy, action accuracy, or something else?
-                </li>
-                <li>
-                    <i>How can we incorporate more real-world knowledge (physics, semantics, dynamics) into generative models?</i>
-                    <br>Current video generation models are trained on diverse web-scale videos that encode real-world knowledge in visual form. Are these visual priors sufficient for accurate dynamic world modeling? If not, how can models learn stronger priors from web action data, and how can we support this process?
-                </li>
-                <li>
-                    <i>How do we transform a video generation model into a unified, scalable world model?</i>
-                    <br>How can we leverage web-scale video data and video generation models to build a unified, scalable world model for diverse tasks (e.g., motion generation, robotic policy learning, and 3d reconstruction)?
-                </li>
+                <li>How well do visual fidelity, physical accuracy, and action accuracy predict whether an agent succeeds at a task?</li>
+                <li>How can generative models learn physics, scene semantics, and dynamics from web videos and action data?</li>
+                <li>How can we turn video generators into world models that support motion generation, robot policy learning, and 3D reconstruction?</li>
             </ul>
             <p>If you share these interests, please feel free to contact me by email!</p>
 
-            <h2>Selected Publications & Manuscripts</h2>
-            <div class="publication-entry">
-                <div class="pub-left">
-                    <img src="https://world-in-world.github.io/media/overview.png" alt="World-in-World" class="w-175">
+            <h2>Selected Publications &amp; Manuscripts</h2>
+
+            <article class="pub">
+                <a class="pub-media" href="https://worldbind.github.io/" target="_blank" rel="noopener noreferrer" aria-label="WorldBind project page">
+                    <video muted loop playsinline preload="none" data-src="assets/media/teasers/worldbind.mp4"></video>
+                    <img class="pub-cover" src="assets/media/teasers/worldbind.jpg" alt="">
+                </a>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://worldbind.github.io/" target="_blank" rel="noopener noreferrer">WorldBind: Explicit Correspondence Makes 4D Composition Easy</a>
+                    <div class="pub-authors"><b>Jiahan Zhang</b>, Shaoteng Liu, Tianyu Wang, Chongjian Ge, Soo Ye Kim, Yijun Li, Yuqian Zhou, Zhifei Zhang, Haodong Li, Zhe Lin, Anand Bhattad</div>
+                    <div class="pub-venue">arXiv preprint, 2026</div>
+                    <p class="pub-summary">One unified model that places subjects from image and video references into a shared 4D scene and controls their motion and the camera, using 3D world coordinates to explicitly link each part of the guidance video to the right reference.</p>
                     <div class="pub-links">
-                        <a href="https://drive.google.com/uc?export=download&id=1gsl32ZSg83DgwrpB1O-k2YF27vMfTF7C" target="_blank" rel="noopener noreferrer" class="pub-link">[Paper]</a>
-                        <a href="https://github.com/World-In-World/world-in-world" target="_blank" rel="noopener noreferrer" class="pub-link">[Code]</a>
-                        <a href="https://world-in-world.github.io/" target="_blank" rel="noopener noreferrer" class="pub-link">[Website]</a>
+                        <a href="https://arxiv.org/abs/2612.11686v1" target="_blank" rel="noopener noreferrer">Paper</a>
+                        <a href="https://worldbind.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
                     </div>
                 </div>
-                <div>
-                    <div><b>World-in-World: World Models in a Closed-Loop World</b></div>
-                    <div><span class="pub-authors"><b>Jiahan Zhang*</b>, Muqing Jiang*, Nanru Dai, Taiming Lu, Arda Uzunoglu, Shunchi Zhang, Yana Wei, Jiahao Wang, Vishal M. Patel, Paul Pu Liang, Daniel Khashabi, Cheng Peng, Rama Chellappa, Tianmin Shu, Alan Yuille, Yilun Du, Jieneng Chen†</span></div>
-                    <div>ICLR 2026 · <b>Oral (top 1.3%)</b></div>
-                    <div class="pub-summary">By grounding evaluation in embodied task success rather than visual metrics, World-in-World provides a principled yardstick and a comprehensive framework for assessing the real-world utility of generative world models in embodied settings.</div>
-                </div>
-            </div>
+            </article>
 
-            <div class="publication-entry">
-                <div class="pub-left">
-                    <img src="https://vanillaer.github.io/assets/media/PTA.png" alt="PTA" class="w-175">
+            <article class="pub">
+                <a class="pub-media" href="https://generative-cinematographer.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Generative Cinematographer project page">
+                    <video muted loop playsinline preload="none" data-src="assets/media/teasers/cinematographer.mp4"></video>
+                    <img class="pub-cover" src="assets/media/teasers/cinematographer.jpg" alt="">
+                </a>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://generative-cinematographer.github.io/" target="_blank" rel="noopener noreferrer">Generative Cinematographer: Composing Camera and Object Motion in 3D</a>
+                    <div class="pub-authors"><b>Jiahan Zhang</b>, Chaohao Yang, Namitha Guruprasad, Vivekjyoti Banerjee, Trong-Tung Nguyen, Alan Yuille, Anand Bhattad</div>
+                    <div class="pub-venue">arXiv preprint, 2026</div>
+                    <p class="pub-summary">Generative Cinematographer builds an editable 3D scene from one image so artists can choreograph camera and object motion together before generating a video.</p>
                     <div class="pub-links">
-                        <a href="https://arxiv.org/pdf/2509.19994" target="_blank" rel="noopener noreferrer" class="pub-link">[Paper]</a>
-                        <a href="https://github.com/vanillaer/PTA" target="_blank" rel="noopener noreferrer" class="pub-link">[Code Soon]</a>
+                        <a href="https://arxiv.org/abs/2610.02180" target="_blank" rel="noopener noreferrer">Paper</a>
+                        <a href="https://generative-cinematographer.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                        <a href="https://github.com/vanillaer/GenCine" target="_blank" rel="noopener noreferrer">Code</a>
                     </div>
                 </div>
-                <div>
-                    <div><b>Improving Generalizability and Undetectability for Targeted Adversarial Attacks on Multimodal Pre-trained Models</b></div>
-                    <div><span class="pub-authors">Zhifang Zhang*, <b>Jiahan Zhang*</b>, Shengjie Zhou, Qi Wei, Shuo He, Feng Liu, Lei Feng†</span></div>
-                    <div>IEEE TPAMI 2026</div>
-                    <div class="pub-summary">We propose Proxy Targeted Attack (PTA), enabling adversarial examples to generalize to semantically similar targets while remaining on-manifold to evade anomaly detection, revealing a new vulnerability in large multimodal models.</div>
-                </div>
-            </div>
+            </article>
 
-            <div class="publication-entry">
-                <div class="pub-left">
-                    <img src="https://vanillaer.github.io/assets/media/CPL_overview.png" alt="CPL overview" class="w-175">
+            <article class="pub">
+                <a class="pub-media" href="https://fracgen.github.io/" target="_blank" rel="noopener noreferrer" aria-label="FracGen project page">
+                    <video muted loop playsinline preload="none" data-src="assets/media/teasers/fracgen.mp4"></video>
+                    <img class="pub-cover" src="assets/media/teasers/fracgen.jpg" alt="">
+                </a>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://fracgen.github.io/" target="_blank" rel="noopener noreferrer">FracGen: Learning How Objects Stretch and Tear with Physics-Informed Video Generation</a>
+                    <div class="pub-authors">Trong-Tung Nguyen, <b>Jiahan Zhang</b>, Anand Bhattad</div>
+                    <div class="pub-venue">arXiv preprint, 2026</div>
+                    <p class="pub-summary">A fracture-aware video generation model that turns one image of an intact object into a physically plausible tearing video, with control over where it tears, how fast the crack spreads, and how much it deforms before breaking.</p>
                     <div class="pub-links">
-                        <a href="https://arxiv.org/pdf/2406.10502" target="_blank" rel="noopener noreferrer" class="pub-link">[Paper]</a>
-                        <a href="https://github.com/vanillaer/CPL-ICML2024" target="_blank" rel="noopener noreferrer" class="pub-link">[Code]</a>
-                        <a href="https://icml.cc/virtual/2024/oral/35456" target="_blank" rel="noopener noreferrer" class="pub-link">[Website]</a>
+                        <a href="https://arxiv.org/abs/2609.38152" target="_blank" rel="noopener noreferrer">Paper</a>
+                        <a href="https://fracgen.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                        <a href="https://github.com/nttung1110/FracGen" target="_blank" rel="noopener noreferrer">Code</a>
                     </div>
                 </div>
-                <div>
-                    <div><b>Candidate Pseudolabel Learning: Enhancing Vision-Language Models by Prompt Tuning with Unlabeled Data</b></div>
-                    <div><span class="pub-authors"><b>Jiahan Zhang*</b>, Qi Wei*, Feng Liu, Lei Feng†</span></div>
-                    <div>ICML 2024 · <b>Oral (top 1.4%)</b></div>
-                    <div class="pub-summary">Candidate Pseudolabel Learning (CPL) fine-tunes VLMs with limited labeled data using candidate label sets and partial-label losses, achieving consistent gains over hard pseudolabeling across nine datasets and three learning paradigms.</div>
-                </div>
-            </div>
+            </article>
 
-            <h2 id="all-publications">All Publications & Manuscripts</h2>
-            <ol>
+            <article class="pub">
+                <a class="pub-media" href="https://world-in-world.github.io/" target="_blank" rel="noopener noreferrer" aria-label="World-in-World project page">
+                    <video muted loop playsinline preload="none" data-src="assets/media/teasers/world_in_world.mp4"></video>
+                    <img class="pub-cover" src="assets/media/teasers/world_in_world.jpg" alt="">
+                </a>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://world-in-world.github.io/" target="_blank" rel="noopener noreferrer">World-in-World: World Models in a Closed-Loop World</a>
+                    <div class="pub-authors"><b>Jiahan Zhang*</b>, Muqing Jiang*, Nanru Dai, Taiming Lu, Arda Uzunoglu, Shunchi Zhang, Yana Wei, Jiahao Wang, Vishal M. Patel, Paul Pu Liang, Daniel Khashabi, Cheng Peng, Rama Chellappa, Tianmin Shu, Alan Yuille, Yilun Du, Jieneng Chen</div>
+                    <div class="pub-venue">ICLR 2026 <span class="pub-award">Oral (top 1.3%)</span></div>
+                    <p class="pub-summary">By grounding evaluation in embodied task success rather than visual metrics, World-in-World provides a principled yardstick and a comprehensive framework for assessing the real-world utility of generative world models in embodied settings.</p>
+                    <div class="pub-links">
+                        <a href="https://drive.google.com/uc?export=download&id=1gsl32ZSg83DgwrpB1O-k2YF27vMfTF7C" target="_blank" rel="noopener noreferrer">Paper</a>
+                        <a href="https://world-in-world.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                        <a href="https://github.com/World-In-World/world-in-world" target="_blank" rel="noopener noreferrer">Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="pub">
+                <a class="pub-media" href="https://arxiv.org/pdf/2509.19994" target="_blank" rel="noopener noreferrer" aria-label="PTA paper">
+                    <img src="assets/media/PTA.png" alt="Proxy Targeted Attack overview" loading="lazy">
+                </a>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://arxiv.org/pdf/2509.19994" target="_blank" rel="noopener noreferrer">Improving Generalizability and Undetectability for Targeted Adversarial Attacks on Multimodal Pre-trained Models</a>
+                    <div class="pub-authors">Zhifang Zhang*, <b>Jiahan Zhang*</b>, Shengjie Zhou, Qi Wei, Shuo He, Feng Liu, Lei Feng</div>
+                    <div class="pub-venue">IEEE TPAMI 2026</div>
+                    <p class="pub-summary">We propose Proxy Targeted Attack (PTA), enabling adversarial examples to generalize to semantically similar targets while remaining on-manifold to evade anomaly detection, revealing a new vulnerability in large multimodal models.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/pdf/2509.19994" target="_blank" rel="noopener noreferrer">Paper</a>
+                        <a href="https://github.com/vanillaer/PTA" target="_blank" rel="noopener noreferrer">Code (soon)</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="pub">
+                <a class="pub-media" href="https://arxiv.org/pdf/2406.10502" target="_blank" rel="noopener noreferrer" aria-label="CPL paper">
+                    <img src="assets/media/CPL_overview.png" alt="Candidate Pseudolabel Learning overview" loading="lazy">
+                </a>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://arxiv.org/pdf/2406.10502" target="_blank" rel="noopener noreferrer">Candidate Pseudolabel Learning: Enhancing Vision-Language Models by Prompt Tuning with Unlabeled Data</a>
+                    <div class="pub-authors"><b>Jiahan Zhang*</b>, Qi Wei*, Feng Liu, Lei Feng</div>
+                    <div class="pub-venue">ICML 2024 <span class="pub-award">Oral (top 1.4%)</span></div>
+                    <p class="pub-summary">Candidate Pseudolabel Learning (CPL) fine-tunes VLMs with limited labeled data using candidate label sets and partial-label losses, achieving consistent gains over hard pseudolabeling across nine datasets and three learning paradigms.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/pdf/2406.10502" target="_blank" rel="noopener noreferrer">Paper</a>
+                        <a href="https://icml.cc/virtual/2024/oral/35456" target="_blank" rel="noopener noreferrer">Project</a>
+                        <a href="https://github.com/vanillaer/CPL-ICML2024" target="_blank" rel="noopener noreferrer">Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <h2 id="all-publications">All Publications &amp; Manuscripts</h2>
+            <ol class="pub-list">
                 <li>
-                    <div><b>Candidate Pseudolabel Learning: Enhancing Vision-Language Models by Prompt Tuning with Unlabeled Data</b></div>
-                    <div><span class="pub-authors"><b>Jiahan Zhang*</b>, Qi Wei*, Feng Liu, Lei Feng†</span></div>
-                    <div>ICML 2024 · <b>Oral (top 1.4%)</b></div>
+                    <a class="pub-title" href="https://arxiv.org/pdf/2406.10502" target="_blank" rel="noopener noreferrer">Candidate Pseudolabel Learning: Enhancing Vision-Language Models by Prompt Tuning with Unlabeled Data</a>
+                    <div class="pub-authors"><b>Jiahan Zhang*</b>, Qi Wei*, Feng Liu, Lei Feng</div>
+                    <div class="pub-venue">ICML 2024 <span class="pub-award">Oral (top 1.4%)</span></div>
                 </li>
                 <li>
-                    <div><b>Influence-Based Fair Selection for Sample-Discriminative Backdoor Attack</b></div>
-                    <div><span class="pub-authors">Qi Wei, Shuo He, <b>Jiahan Zhang</b>, Lei Feng, Bo An†</span></div>
-                    <div>AAAI 2025 · <b>Oral</b></div>
+                    <span class="pub-title">Influence-Based Fair Selection for Sample-Discriminative Backdoor Attack</span>
+                    <div class="pub-authors">Qi Wei, Shuo He, <b>Jiahan Zhang</b>, Lei Feng, Bo An</div>
+                    <div class="pub-venue">AAAI 2025 <span class="pub-award">Oral</span></div>
                 </li>
                 <li>
-                    <div><b>World-in-World: World Models in a Closed-Loop World</b></div>
-                    <div><span class="pub-authors"><b>Jiahan Zhang*</b>, Muqing Jiang*, Nanru Dai, Taiming Lu, Arda Uzunoglu, Shunchi Zhang, Yana Wei, Jiahao Wang, Vishal M. Patel, Paul Pu Liang, Daniel Khashabi, Cheng Peng, Rama Chellappa, Tianmin Shu, Alan Yuille, Yilun Du, Jieneng Chen†</span></div>
-                    <div>ICLR 2026 · <b>Oral (top 1.3%)</b></div>
+                    <a class="pub-title" href="https://world-in-world.github.io/" target="_blank" rel="noopener noreferrer">World-in-World: World Models in a Closed-Loop World</a>
+                    <div class="pub-authors"><b>Jiahan Zhang*</b>, Muqing Jiang*, Nanru Dai, Taiming Lu, Arda Uzunoglu, Shunchi Zhang, Yana Wei, Jiahao Wang, Vishal M. Patel, Paul Pu Liang, Daniel Khashabi, Cheng Peng, Rama Chellappa, Tianmin Shu, Alan Yuille, Yilun Du, Jieneng Chen</div>
+                    <div class="pub-venue">ICLR 2026 <span class="pub-award">Oral (top 1.3%)</span></div>
                 </li>
                 <li>
-                    <div><b>Improving Generalizability and Undetectability for Targeted Adversarial Attacks on Multimodal Pre-trained Models</b></div>
-                    <div><span class="pub-authors">Zhifang Zhang*, <b>Jiahan Zhang*</b>, Shengjie Zhou, Qi Wei, Shuo He, Feng Liu, Lei Feng†</span></div>
-                    <div>TPAMI 2026</div>
+                    <a class="pub-title" href="https://arxiv.org/pdf/2509.19994" target="_blank" rel="noopener noreferrer">Improving Generalizability and Undetectability for Targeted Adversarial Attacks on Multimodal Pre-trained Models</a>
+                    <div class="pub-authors">Zhifang Zhang*, <b>Jiahan Zhang*</b>, Shengjie Zhou, Qi Wei, Shuo He, Feng Liu, Lei Feng</div>
+                    <div class="pub-venue">TPAMI 2026</div>
                 </li>
                 <li>
-                    <div><b>EvoWorld: Evolving Panoramic World Generation with Explicit 3D Memory</b></div>
-                    <div><span class="pub-authors">Jiahao Wang, Luoxin Ye, TaiMing Lu, Junfei Xiao, <b>Jiahan Zhang</b>, Yuxiang Guo, Xijun Liu, Rama Chellappa, Cheng Peng, Alan Yuille, Jieneng Chen†</span></div>
-                    <div>Under review</div>
+                    <a class="pub-title" href="https://arxiv.org/abs/2510.01183" target="_blank" rel="noopener noreferrer">EvoWorld: Evolving Panoramic World Generation with Explicit 3D Memory</a>
+                    <div class="pub-authors">Jiahao Wang, Luoxin Ye, TaiMing Lu, Junfei Xiao, <b>Jiahan Zhang</b>, Yuxiang Guo, Xijun Liu, Rama Chellappa, Cheng Peng, Alan Yuille, Jieneng Chen</div>
+                    <div class="pub-venue">arXiv preprint, 2025</div>
+                </li>
+                <li>
+                    <a class="pub-title" href="https://worldbind.github.io/" target="_blank" rel="noopener noreferrer">WorldBind: Explicit Correspondence Makes 4D Composition Easy</a>
+                    <div class="pub-authors"><b>Jiahan Zhang</b>, Shaoteng Liu, Tianyu Wang, Chongjian Ge, Soo Ye Kim, Yijun Li, Yuqian Zhou, Zhifei Zhang, Haodong Li, Zhe Lin, Anand Bhattad</div>
+                    <div class="pub-venue">arXiv preprint, 2026</div>
+                </li>
+                <li>
+                    <a class="pub-title" href="https://arxiv.org/abs/2610.02180" target="_blank" rel="noopener noreferrer">Generative Cinematographer: Composing Camera and Object Motion in 3D</a>
+                    <div class="pub-authors"><b>Jiahan Zhang</b>, Chaohao Yang, Namitha Guruprasad, Vivekjyoti Banerjee, Trong-Tung Nguyen, Alan Yuille, Anand Bhattad</div>
+                    <div class="pub-venue">arXiv preprint, 2026</div>
+                </li>
+                <li>
+                    <a class="pub-title" href="https://arxiv.org/abs/2609.38152" target="_blank" rel="noopener noreferrer">FracGen: Learning How Objects Stretch and Tear with Physics-Informed Video Generation</a>
+                    <div class="pub-authors">Trong-Tung Nguyen, <b>Jiahan Zhang</b>, Anand Bhattad</div>
+                    <div class="pub-venue">arXiv preprint, 2026</div>
+                </li>
+                <li>
+                    <a class="pub-title" href="https://lat-dyn-reason.github.io/" target="_blank" rel="noopener noreferrer">Learning How the World Evolves: Extrapolative Video World Models via Latent Dynamics Reasoning</a>
+                    <div class="pub-authors">Haodong Li, Shaoteng Liu, Tianyu Wang, Chongjian Ge, Sihui Ji, <b>Jiahan Zhang</b>, Xin Lin, Haolin Lu, Zhe Lin, Manmohan Chandraker</div>
+                    <div class="pub-venue">AAAI 2027</div>
                 </li>
             </ol>
 
@@ -169,5 +233,19 @@
         </div>
     </div>
 
+    <script>
+        // Play each publication teaser only while the cursor is over its card (its cover fades out); load it on first hover.
+        document.querySelectorAll(".pub-media video[data-src]").forEach(video => {
+            const card = video.closest(".pub");
+            card.addEventListener("mouseenter", () => {
+                if (!video.src) video.src = video.dataset.src;
+                video.play().catch(() => {});
+            });
+            card.addEventListener("mouseleave", () => {
+                video.pause();
+                video.currentTime = 0;
+            });
+        });
+    </script>
 </body>
 </html>
