@@ -33,7 +33,7 @@ Recent / [By Year](#)    * denotes equal contribution
 **Jiahan Zhang**, Shaoteng Liu, Tianyu Wang, Chongjian Ge, Soo Ye Kim, Yijun Li, Yuqian Zhou, Zhifei Zhang, Haodong Li, Zhe Lin, Anand Bhattad\
 arXiv preprint, 2026
 
-One unified model that places subjects from image and video references into a shared 4D scene and controls their motion and the camera, using 3D world coordinates to explicitly link each part of the guidance video to the right reference.
+One unified video model for six 4D composition tasks: paired RGB and world-coordinate guidance ties every surface to its image or video reference. Trained on monocular videos alone, with LLM agents assisting motion authoring at inference.
 
 [Paper](https://arxiv.org/abs/2612.11686v1) · [Project](https://worldbind.github.io/)
 
