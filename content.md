@@ -6,7 +6,7 @@
 
 ![Profile photo placeholder](assets/media/profile_img.png)
 
-I am a Master’s student in Computer Science at Johns Hopkins University. I have been fortunate to collaborate with Prof. [Lei Feng](https://scholar.google.com/citations?user=KomQOFkAAAAJ&hl=zh-CN&oi=ao) at Southeast University, and Prof. [Alan Yuille](https://scholar.google.com/citations?user=FJ-huxgAAAAJ&hl=en) and Ph.D. candidate [Jieneng Chen](https://scholar.google.com/citations?hl=en&user=yLYj88sAAAAJ) at Johns Hopkins University.
+I am a Master’s student in Computer Science at Johns Hopkins University. I have been fortunate to collaborate with Prof. [Lei Feng](https://scholar.google.com/citations?user=KomQOFkAAAAJ&hl=zh-CN&oi=ao) at Southeast University, and Prof. [Alan Yuille](https://scholar.google.com/citations?user=FJ-huxgAAAAJ&hl=en) and Ph.D. candidate [Jieneng Chen](https://scholar.google.com/citations?hl=en&user=yLYj88sAAAAJ) at Johns Hopkins University. During my research internships at Adobe, I worked with [Dr. Shaoteng Liu](https://www.shaotengliu.com/) and [Dr. Zhe Lin](https://research.adobe.com/person/zhe-lin/).
 
 At present, I focus on integrating real-world knowledge into **Generative Models/World Models.** Earlier, I worked on adversarial robustness and weakly supervised learning for large multimodal models, which laid the groundwork for my current research.
 
