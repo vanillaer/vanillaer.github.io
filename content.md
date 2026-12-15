@@ -10,6 +10,8 @@ I am a Master’s student in Computer Science at Johns Hopkins University. I hav
 
 At present, I focus on integrating real-world knowledge into **Generative Models/World Models.** Earlier, I worked on adversarial robustness and weakly supervised learning for large multimodal models, which laid the groundwork for my current research.
 
+> I am currently looking for a research internship starting in 2027. Please feel free to [reach out](mailto:jhanzhang01@gmail.com) if you think I’d be a good fit for your team!
+
 ## Research Interests
 
 I study how to build and evaluate scalable generative world models for embodied agents.

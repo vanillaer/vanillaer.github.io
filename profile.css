@@ -66,6 +66,13 @@ body {
 }
 .contact-box a { margin-right: 16px; }
 
+.internship-callout {
+    padding: 10px 14px;
+    border-left: 3px solid rgb(10, 42, 159);
+    background: #f5f7fc;
+    text-align: left;
+}
+
 /* Publications */
 
 .pub {
