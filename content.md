@@ -8,17 +8,17 @@
 
 I am a Master’s student in Computer Science at Johns Hopkins University. I have been fortunate to collaborate with Prof. [Lei Feng](https://scholar.google.com/citations?user=KomQOFkAAAAJ&hl=zh-CN&oi=ao) at Southeast University, and Prof. [Alan Yuille](https://scholar.google.com/citations?user=FJ-huxgAAAAJ&hl=en) and Ph.D. candidate [Jieneng Chen](https://scholar.google.com/citations?hl=en&user=yLYj88sAAAAJ) at Johns Hopkins University. During my research internships at Adobe, I worked with [Dr. Shaoteng Liu](https://www.shaotengliu.com/) and [Dr. Zhe Lin](https://research.adobe.com/person/zhe-lin/).
 
-At present, I focus on integrating real-world knowledge into **Generative Models/World Models.** Earlier, I worked on adversarial robustness and weakly supervised learning for large multimodal models, which laid the groundwork for my current research.
+At present, I focus on integrating real-world knowledge into **Generative World Models** and **Embodied Agents**. Earlier, I worked on adversarial robustness and weakly supervised learning for large multimodal models, which laid the groundwork for my current research.
 
 > I am currently looking for a research internship starting in 2027. Please feel free to [reach out](mailto:jhanzhang01@gmail.com) if you think I’d be a good fit for your team!
 
 ## Research Interests
 
-I study how to build and evaluate scalable generative world models for embodied agents.
+I study how to build and evaluate scalable generative world models and embodied agents.
 
 * How well do visual fidelity, physical accuracy, and action accuracy predict whether an agent succeeds at a task?
 * How can generative models learn physics, scene semantics, and dynamics from web videos and action data?
-* How can we turn video generators into world models that support motion generation, robot policy learning, and 3D reconstruction?
+* How can we build agents (e.g., with a VLM) that reason about the world and plan actions by interacting with their environment or with humans?
 
 If you share these interests, please feel free to contact me by email.
 
