@@ -8,7 +8,7 @@
 
 I am a Master’s student in Computer Science at Johns Hopkins University. I have been fortunate to collaborate with Prof. [Lei Feng](https://scholar.google.com/citations?user=KomQOFkAAAAJ&hl=zh-CN&oi=ao) at Southeast University, and Prof. [Alan Yuille](https://scholar.google.com/citations?user=FJ-huxgAAAAJ&hl=en) and Ph.D. candidate [Jieneng Chen](https://scholar.google.com/citations?hl=en&user=yLYj88sAAAAJ) at Johns Hopkins University. During my research internships at Adobe, I worked with [Dr. Shaoteng Liu](https://www.shaotengliu.com/) and [Dr. Zhe Lin](https://research.adobe.com/person/zhe-lin/).
 
-At present, I focus on integrating real-world knowledge into **Generative World Models** and **Embodied Agents**. Earlier, I worked on adversarial robustness and weakly supervised learning for large multimodal models, which laid the groundwork for my current research.
+At present, I focus on integrating real-world knowledge into **Generative World Models** and **Agentic Systems**. Earlier, I worked on adversarial robustness and weakly supervised learning for large multimodal models, which laid the groundwork for my current research.
 
 > I am currently looking for a research internship starting in 2027. Please feel free to [reach out](mailto:jhanzhang01@gmail.com) if you think I’d be a good fit for your team!
 
@@ -64,7 +64,7 @@ A fracture-aware video generation model that turns one image of an intact object
 **Jiahan Zhang***, Muqing Jiang*, Nanru Dai, Taiming Lu, Arda Uzunoglu, Shunchi Zhang, Yana Wei, Jiahao Wang, Vishal M. Patel, Paul Pu Liang, Daniel Khashabi, Cheng Peng, Rama Chellappa, Tianmin Shu, Alan Yuille, Yilun Du, Jieneng Chen
 Under review 2025
 
-By grounding evaluation in embodied task success rather than visual metrics, World-in-World provides a principled yardstick and a comprehensive framework for assessing the real-world utility of generative world models in embodied settings.
+By grounding evaluation in embodied task success rather than visual metrics, World-in-World provides a principled yardstick and a comprehensive framework for assessing the real-world utility of generative world models for embodied agents.
 
 [Paper](https://drive.google.com/uc?export=download&id=1gsl32ZSg83DgwrpB1O-k2YF27vMfTF7C) · [Project](https://world-in-world.github.io/) · [Code](https://github.com/World-In-World/world-in-world)
 
